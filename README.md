@@ -1,30 +1,20 @@
 # Jaksen Charles
 
-Design engineer in NYC building AI/devtools, developer workflows, and high-quality interfaces.
+I’m a design engineer in New York. I build tools for designers and the AI agents they work with.
 
-I started in product, visual, and interaction design. Now I am building engineering depth in public: real codebases, small reviewable patches, clear validation, and tools that feel easier to use.
+[Portfolio](https://jaksenc.com/) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3AJaksenc)
 
-## Start Here
+## [Icon Design](https://github.com/Jaksenc/icon-design)
 
-- [Anthropic Connect Rust #165](https://github.com/anthropics/connect-rust/pull/165): added configurable max connection age support to `BoundServer`.
-- [Anthropic Connect Rust #191](https://github.com/anthropics/connect-rust/pull/191): documented raw Hyper transport configuration.
-- [Vercel NCC #1319](https://github.com/vercel/ncc/pull/1319): preserves TypeScript imports for ESM output when packages expose only an `import` export condition.
-- [OpenAI Node #1874](https://github.com/openai/openai-node/pull/1874): documented file content response handling and aligned the exported type with the SDK surface.
-- [Storybook #34766](https://github.com/storybookjs/storybook/pull/34766): added an accessible label to the Object JSON control.
-- [StyleX #1665](https://github.com/facebook/stylex/pull/1665): fixed `stylex-sort-keys` autofix ordering.
+An icon can be perfectly centered in an SVG and still look crooked next to a label. I built Icon Design to help coding agents catch details like that.
 
-## Current Work
+It works in Claude Code, Codex, and Cursor. Ask it to draw a new icon in the style of your existing set or review a whole folder of SVGs. It checks the icons next to text at the sizes people see in the app.
 
-- Design engineering: UI systems, accessibility, interaction quality, and frontend implementation
-- AI/devtools: agent workflows, SDK ergonomics, build tooling, and local-first research tools
-- Open source: small maintainer-friendly patches with clear scope, proof, and follow-through
+[![Twenty icons drawn with Icon Design, shown on light and dark backgrounds](https://raw.githubusercontent.com/Jaksenc/icon-design/main/assets/showcase.png)](https://github.com/Jaksenc/icon-design)
 
-## Links
+## Selected open source work
 
-- [Website](https://jaksenc.com/)
-- [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3AJaksenc)
-- [Public repositories](https://github.com/Jaksenc?tab=repositories&type=source)
-
-## How I Work
-
-Small PRs. Clear validation notes. Accessibility, docs, tests, and interaction quality. I try to make maintainer review easier, not louder.
+- [Storybook](https://github.com/storybookjs/storybook/pull/34766) — Added an accessible label to the JSON control for objects.
+- [StyleX](https://github.com/facebook/stylex/pull/1665) — Fixed the order of keys when the linter applies an automatic fix.
+- [OpenAI Node SDK](https://github.com/openai/openai-node/pull/1874) — Clarified how to read file responses and updated the TypeScript type.
+- [Anthropic Connect Rust](https://github.com/anthropics/connect-rust/pull/165) — Added a setting to limit how long a server keeps a connection open.
